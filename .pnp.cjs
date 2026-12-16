@@ -132,7 +132,7 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:e376c6d25689d1413f13b759a5649fe969efab30320e886cab81ece2b6daf8c4c74f642faff7228a9a286b4b82bc7bac5773e45f1085910307cd111b19a8cd17#npm:4.4.0"],\
           ["gensync", "npm:1.0.0-beta.2"],\
           ["json5", "npm:2.2.3"],\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -172,7 +172,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-validator-option", "npm:7.29.7"],\
           ["browserslist", "npm:4.24.4"],\
           ["lru-cache", "npm:5.1.1"],\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2474,7 +2474,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@npmcli-fs-npm-4.0.0-1d9cc8a27b-405c4490e1.zip/node_modules/@npmcli/fs/",\
         "packageDependencies": [\
           ["@npmcli/fs", "npm:4.0.0"],\
-          ["semver", "npm:7.7.1"]\
+          ["semver", "npm:7.8.5"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5722,7 +5722,7 @@ const RAW_RUNTIME_STATE =
           ["node-gyp", "npm:11.2.0"],\
           ["nopt", "npm:8.1.0"],\
           ["proc-log", "npm:5.0.0"],\
-          ["semver", "npm:7.7.1"],\
+          ["semver", "npm:7.8.5"],\
           ["tar", "npm:7.4.3"],\
           ["tinyglobby", "npm:0.2.12"],\
           ["which", "npm:5.0.0"]\
@@ -6583,17 +6583,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["semver", [\
-      ["npm:6.3.1", {\
-        "packageLocation": "./.yarn/cache/semver-npm-6.3.1-bcba31fdbe-1ef3a85bd0.zip/node_modules/semver/",\
+      ["npm:6.3.2", {\
+        "packageLocation": "./.yarn/cache/semver-npm-6.3.2-7d8788dad7-57f6808743.zip/node_modules/semver/",\
         "packageDependencies": [\
-          ["semver", "npm:6.3.1"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:7.7.1", {\
-        "packageLocation": "./.yarn/cache/semver-npm-7.7.1-4572475307-4cfa1eb91e.zip/node_modules/semver/",\
-        "packageDependencies": [\
-          ["semver", "npm:7.7.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }],\
